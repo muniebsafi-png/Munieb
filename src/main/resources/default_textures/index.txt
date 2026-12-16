@@ -1,0 +1,15 @@
+totem/totem_rot.png
+totem/totem_blau.png
+totem/totem_lila.png
+schwert/schwert_rubin.png
+schwert/schwert_eis.png
+schwert/schwert_gold.png
+mace/mace_stahl.png
+mace/mace_neon.png
+mace/mace_rot.png
+anchor/anchor_lila.png
+anchor/anchor_feuer.png
+anchor/anchor_eis.png
+crystal/crystal_rosa.png
+crystal/crystal_eis.png
+crystal/crystal_gold.png

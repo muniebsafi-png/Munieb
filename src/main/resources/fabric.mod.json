@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "texturewahl",
+  "version": "${version}",
+  "name": "RDXMALI - TexturWahl",
+  "description": "Texture-Customizer: erkennt Texturen aus Resourcepacks und Mods, zeigt eine Vorschau und wendet sie im Spiel an. Taste K oder /texturewahl.",
+  "authors": ["Du"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["de.texturewahl.TexturWahl"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
